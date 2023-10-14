@@ -19,9 +19,9 @@
 
 ## Ramas
            
-| Nombre rama          |  Propósito                   | 
-|----------------------|------------------------------|
-| main                 | |                                
-| develop              |  |
-|                      |  |     
+| Nombre rama          |  Propósito                   | Iteración|
+|----------------------|------------------------------|----------|
+| main                 |                              | Todas    |                               
+| desarrollo           |                              | Todas    |
+|                      |                              | 1        |
 
