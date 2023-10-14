@@ -58,6 +58,13 @@
 |   W2         |           |
 
 # Sprint #1
+
+## Historias a desarrollar
+|ID      |  NOMBRE                         |
+|--------|---------------------------------|
+|   |  |
+|   |  |
+
 ## Evidencias Reuniones
 |Semana reunión| Evidencia |
 |--------------|-----------|
@@ -65,6 +72,13 @@
 |   W4         |           |
 
 # Sprint #2
+
+## Historias a desarrollar
+|ID      |  NOMBRE                         |
+|--------|---------------------------------|
+|   |  |
+|   |  |
+
 ## Evidencias Reuniones
 |Semana reunión| Evidencia |
 |--------------|-----------|
@@ -72,6 +86,13 @@
 |   W6         |           |
 
 # Sprint #3
+
+## Historias a desarrollar
+|ID      |  NOMBRE                         |
+|--------|---------------------------------|
+|   |  |
+|   |  |
+
 ## Evidencias Reuniones
 |Semana reunión| Evidencia |
 |--------------|-----------|
