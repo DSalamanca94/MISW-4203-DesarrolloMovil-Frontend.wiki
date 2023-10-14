@@ -78,6 +78,7 @@
 |--------|---------------------------------|
 |   |  |
 |   |  |
+|   |  |
 
 ## Evidencias Reuniones
 |Semana reunión| Evidencia |
@@ -90,6 +91,7 @@
 ## Historias a desarrollar
 |ID      |  NOMBRE                         |
 |--------|---------------------------------|
+|   |  |
 |   |  |
 |   |  |
 
