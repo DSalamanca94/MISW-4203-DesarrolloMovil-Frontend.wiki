@@ -52,12 +52,28 @@
 
 ## Evidencias Reuniones
 
+|Semana reunión| Evidencia |
+|--------------|-----------|
+|   W1         |           |
+|   W2         |           |
+
 # Sprint #1
 ## Evidencias Reuniones
+|Semana reunión| Evidencia |
+|--------------|-----------|
+|   W3         |           |
+|   W4         |           |
 
 # Sprint #2
 ## Evidencias Reuniones
+|Semana reunión| Evidencia |
+|--------------|-----------|
+|   W5         |           |
+|   W6         |           |
 
 # Sprint #3
 ## Evidencias Reuniones
-
+|Semana reunión| Evidencia |
+|--------------|-----------|
+|   W7         |           |
+|   W8         |           |
