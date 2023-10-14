@@ -24,7 +24,7 @@
 | main                 |                              | Todas    |                               
 | desarrollo           |                              | Todas    |
 |                      |                              | 1        |
-# sprint Inception
+# Sprint Inception
 
 ## User History Map
 
@@ -51,4 +51,6 @@
 |            |
 
 ## Evidencia Reunión
+
+# Sprint #1
 
