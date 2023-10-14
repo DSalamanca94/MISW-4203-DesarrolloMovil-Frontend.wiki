@@ -5,8 +5,8 @@
 ## Miembros del Equipo:
 |Nombre   | Email  | Rol       |
 |---------|--------|--------|
-|David Felipe Salamanca Zambrano||Desarrollador |
-| ||Desarrollador|
-| ||Desarrollador|
+|David Felipe Salamanca Zambrano|d.salamancaz@uniandes.edu.co|Desarrollador |
+|Diego Alejandro Correa Díaz |d.corread@uniandes.edu.co|Desarrollador|
+|Julio Cárdenas Sotelo |jc.cardenass12@uniandes.edu.co|Desarrollador|
 |Luz Stella Ochoa Marin|ls.ochoa@uniandes.edu.co |Desarrollador|
 
