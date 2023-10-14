@@ -10,3 +10,18 @@
 |Julio Cárdenas Sotelo |jc.cardenass12@uniandes.edu.co|Desarrollador|
 |Luz Stella Ochoa Marin|ls.ochoa@uniandes.edu.co |Desarrollador|
 
+## Repositorios
+               
+| Nombre               |  Ubicación (url/directorio)  | Propósito                          |
+|----------------------|------------------------------|------------------------------------|
+| Repositorio BackEnd|                           |                                    |
+| Repositorio FronEnd|                           |                                    |
+
+## Ramas
+           
+| Nombre rama          |  Propósito                   | 
+|----------------------|------------------------------|
+| main                 | |                                
+| develop              |  |
+|                      |  |     
+
