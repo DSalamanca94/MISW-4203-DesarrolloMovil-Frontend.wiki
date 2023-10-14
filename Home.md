@@ -33,7 +33,7 @@
 |            |
 
 ## BackLog
-|ID      |  NOMBRE                         |PHU    | Detalle| Actividades | Iteración |
+|ID      |  NOMBRE                         |PHU    | Detalle| Tareas      | Iteración |
 |--------|---------------------------------|-------|--------|-------------|-----------|
 | HU01   |  Consultar catálogo de álbumes  |       | Ver    | Ver         | 1         |
 | HU02   |                                 |       | Ver    | Ver         | 1         |
