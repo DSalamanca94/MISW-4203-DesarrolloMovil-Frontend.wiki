@@ -36,16 +36,18 @@
 |ID      |  NOMBRE                         |PHU    | Detalle| Actividades | Iteración |
 |--------|---------------------------------|-------|--------|-------------|-----------|
 | HU01   |  Consultar catálogo de álbumes  |       | Ver    | Ver         | 1         |
-|        |                                 |       | Ver    | Ver         | 1         |
-|        |                                 |       | Ver    | Ver         | 2         |
-|        |                                 |       | Ver    | Ver         | 2         |
-|        |                                 |       | Ver    | Ver         | 2         |
-|        |                                 |       | Ver    | Ver         | 3         |
-|        |                                 |       | Ver    | Ver         | 3         |
-|        |                                 |       | Ver    | Ver         | 3         |
+| HU02   |                                 |       | Ver    | Ver         | 1         |
+| HU03   |                                 |       | Ver    | Ver         | 2         |
+| HU04   |                                 |       | Ver    | Ver         | 2         |
+| HU05   |                                 |       | Ver    | Ver         | 2         |
+| HU06   |                                 |       | Ver    | Ver         | 3         |
+| HU07   |                                 |       | Ver    | Ver         | 3         |
+| HU08   |                                 |       | Ver    | Ver         | 3         |
 
 
 ## Wireframe navegable
 |URL         |
 |------------|
 |            |
+
+## Evidencia Reunión
