@@ -33,16 +33,16 @@
 |            |
 
 ## BackLog
-|Código      |  Nombre                      | Iteración|
-|------------|------------------------------|----------|
-|            |                              |    1     | 
-|            |                              |    1     | 
-|            |                              |    2     | 
-|            |                              |    2     | 
-|            |                              |    2     | 
-|            |                              |    3     | 
-|            |                              |    3     | 
-|            |                              |    3     | 
+|ID      |  NOMBRE|                        |PHU    | Detalle| Actividades | Iteración |
+|--------|---------------------------------|-------|--------|-------------|-----------|
+| HU01   |  Consultar catálogo de álbumes  |       | Ver    | Ver         | 1         |
+|        |                                 |       | Ver    | Ver         | 1         |
+|        |                                 |       | Ver    | Ver         | 2         |
+|        |                                 |       | Ver    | Ver         | 2         |
+|        |                                 |       | Ver    | Ver         | 2         |
+|        |                                 |       | Ver    | Ver         | 3         |
+|        |                                 |       | Ver    | Ver         | 3         |
+|        |                                 |       | Ver    | Ver         | 3         |
 
 
 ## Wireframe navegable
