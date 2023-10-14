@@ -36,7 +36,7 @@
 |ID      |  NOMBRE                         |PHU    | Detalle| Tareas      | Iteración |
 |--------|---------------------------------|-------|--------|-------------|-----------|
 | HU01   |  Consultar catálogo de álbumes  |       | Ver    | Ver         | 1         |
-| HU02   |                                 |       | Ver    | Ver         | 1         |
+| HU02   |  Consulta la información detalla de un álbum                                |       | Ver    | Ver         | 1         |
 | HU03   |                                 |       | Ver    | Ver         | 2         |
 | HU04   |                                 |       | Ver    | Ver         | 2         |
 | HU05   |                                 |       | Ver    | Ver         | 2         |
