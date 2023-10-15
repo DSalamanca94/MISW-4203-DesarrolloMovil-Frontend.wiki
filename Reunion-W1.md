@@ -1,8 +1,8 @@
-# **Bitácora de reunión W1** : Planeación
+# **Bitácora de reunión W1** 
 
-| **Fecha** |**Hora Inicial** | **Hora Final** | **Forma reunirse** |
-|-----------|-----------------|----------------|--------------------|
-|           |                 |                |  Teams             |
+| **Fecha** |**Hora Inicial** | **Hora Final** | **Forma reunirse** | **Objetivo Reunión**                                        |
+|-----------|-----------------|----------------|--------------------|-------------------------------------------------------------|
+|           |                 |                |  Teams             | Planeación del sprint inception.                            |
 
 
 | Participantes                    | Asistió   | Motivo por no asistir |
