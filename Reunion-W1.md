@@ -3,6 +3,7 @@
 ### Fecha: 
 ### Hora Inicial: 
 ### Hora Final: 
+|### Forma reunirse | Teams|
 
 ### Participantes:
 * David Felipe Salamanca Zambrano
