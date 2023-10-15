@@ -66,7 +66,7 @@
 
 * Se utilizará Slack como principal herramienta de comunicación y Microsoft Teams como la principal herramienta de llamadas. En caso de emergencias o de buscar a un compañero en específico se utilizará WhatsApp. 
 
-* Respeto y Buena comunicación entre los integrantes del equipo, propiciar un buen ambiente de trabajo en las reuniones. 
+* Respeto y buena comunicación entre los integrantes del equipo, propiciar un buen ambiente de trabajo en las reuniones. 
 
 * Puntualidad en las reuniones. 
 
