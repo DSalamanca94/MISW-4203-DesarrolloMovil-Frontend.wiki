@@ -53,6 +53,44 @@
 | HU09   | Comentar un álbum               |       |3 |  
 | HU15   | Agregar un álbum a un artista   |       |3 | 
 
+## -Contrato
+### **Acuerdos** 
+
+*Nos comprometemos a reunirnos los martes a las 9pm para hacer la distribución del trabajo, trayendo leído cuales son las actividades de la semana. 
+
+*El equipo se compromete a cumplir con las actividades y tareas asignadas, entregando en las fechas pactadas, bajo los términos acordados con el equipo. 
+
+*Hablar con tiempo acerca de los problemas que hemos resuelto las actividades a lo largo de la semana para poder solucionarlos con la mayor antelación. Evitar dejar acumular los problemas. 
+
+*Trabajo Autónomo para el manejo de las nuevas tecnologías.  
+
+*Se utilizará Slack como principal herramienta de comunicación y Microsoft Teams como la principal herramienta de llamadas. En caso de emergencias o de buscar a un compañero en específico se utilizará WhatsApp. 
+
+*Respeto y Buena comunicación entre los integrantes del equipo, propiciar un buen ambiente de trabajo en las reuniones. 
+
+*Puntualidad en las reuniones. 
+
+ 
+
+## **Metodologías** 
+
+*GitFlow para la integración del desarrollo. 
+
+*Tablero de desarrollo en Github para mantener cuales son las actividades. 
+
+*Integración continua. 
+
+*Implementación de prueba automatizadas para la validación del código. 
+
+*Comunicación activa con los tutores asignados. 
+
+*Definiremos una próxima reunión de seguimiento el martes como parte de la distribución del trabajo de la semana. 
+
+*Nos comprometemos a hacer despliegues antes del Domingo a medio día. 
+
+*Distribución de las actividades de manera equitativa. 
+
+*En caso de que algún integrante tenga algún tipo de compromiso que le impida reunirse o entregar el trabajo acordado para el día deberá comprometerse entregar el trabajo antes para no atrasar el trabajo de los demás integrantes. 
 
 ## Wireframe navegable
 |URL         |
