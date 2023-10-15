@@ -125,7 +125,7 @@
 |--------|---------------------------------|-------|--------------------|-------|-------|
 | HU01   | Consultar catálogo de álbumes   |[Ver](https://github.com/DSalamanca94/MISW-4203-DesarrolloMovil-Frontend/wiki/Detalle-HU01)| David Felipe Salamanca Zambrano      |[Ver](https://github.com/DSalamanca94/MISW-4203-DesarrolloMovil-Frontend/wiki/Tareas-HU01)|8|
 | HU02   | Consultar información detallada de álbumes|[Ver](https://github.com/DSalamanca94/MISW-4203-DesarrolloMovil-Frontend/wiki/Detalle-HU02)|David Felipe Salamanca Zambrano |[Ver](https://github.com/DSalamanca94/MISW-4203-DesarrolloMovil-Frontend/wiki/Tareas-HU02)|9|
-| HU07   | Crear álbum                     | [Ver](https://github.com/DSalamanca94/MISW-4203-DesarrolloMovil-Frontend/wiki/Detalle-HU07)| Diego Alejandro Correa Díaz     |[Ver](https://github.com/DSalamanca94/MISW-4203-DesarrolloMovil-Frontend/wiki/Tareas-HU07)||
+| HU07   | Crear álbum                     | [Ver](https://github.com/DSalamanca94/MISW-4203-DesarrolloMovil-Frontend/wiki/Detalle-HU07)| Diego Alejandro Correa Díaz     |[Ver](https://github.com/DSalamanca94/MISW-4203-DesarrolloMovil-Frontend/wiki/Tareas-HU07)|13|
 
 
 ## Evidencias Reuniones
@@ -139,9 +139,9 @@
 ## Historias a desarrollar
 |ID      |  NOMBRE                         |Detalle|Responsable Detalle| Tareas| PHU |
 |--------|---------------------------------|-------|-------------------|-------|-------|
-| HU08   | Asociar Track con un álbum      |[Ver](https://github.com/DSalamanca94/MISW-4203-DesarrolloMovil-Frontend/wiki/Detalle-HU08)| Julio Cárdenas Sotelo       |[Ver](https://github.com/DSalamanca94/MISW-4203-DesarrolloMovil-Frontend/wiki/Tareas-HU08)||
-| HU09   | Comentar un álbum               |[Ver](https://github.com/DSalamanca94/MISW-4203-DesarrolloMovil-Frontend/wiki/Detalle-HU09) |  Julio Cárdenas Sotelo     |[Ver](https://github.com/DSalamanca94/MISW-4203-DesarrolloMovil-Frontend/wiki/Tareas-HU09)||
-| HU15   | Agregar un álbum a un artista   |[Ver](https://github.com/DSalamanca94/MISW-4203-DesarrolloMovil-Frontend/wiki/Detalle-HU15) | Diego Alejandro Correa Díaz     |[Ver](https://github.com/DSalamanca94/MISW-4203-DesarrolloMovil-Frontend/wiki/Tareas-HU15)||
+| HU08   | Asociar Track con un álbum      |[Ver](https://github.com/DSalamanca94/MISW-4203-DesarrolloMovil-Frontend/wiki/Detalle-HU08)| Julio Cárdenas Sotelo       |[Ver](https://github.com/DSalamanca94/MISW-4203-DesarrolloMovil-Frontend/wiki/Tareas-HU08)|6|
+| HU09   | Comentar un álbum               |[Ver](https://github.com/DSalamanca94/MISW-4203-DesarrolloMovil-Frontend/wiki/Detalle-HU09) |  Julio Cárdenas Sotelo     |[Ver](https://github.com/DSalamanca94/MISW-4203-DesarrolloMovil-Frontend/wiki/Tareas-HU09)|6|
+| HU15   | Agregar un álbum a un artista   |[Ver](https://github.com/DSalamanca94/MISW-4203-DesarrolloMovil-Frontend/wiki/Detalle-HU15) | Diego Alejandro Correa Díaz     |[Ver](https://github.com/DSalamanca94/MISW-4203-DesarrolloMovil-Frontend/wiki/Tareas-HU15)|6|
 
 ## Evidencias Reuniones
 
