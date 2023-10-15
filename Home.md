@@ -77,9 +77,9 @@
 ## Historias a desarrollar
 |ID      |  NOMBRE                         |Detalle|Responsable Detalle |Tareas| PHU|
 |--------|---------------------------------|-------|--------------------|-------|-------|
-| HU01   | Consultar catálogo de álbumes   |[Ver]()|       |[Ver]()||
-| HU02   | Consultar información detallada de álbumes|[Ver]()| |[Ver]()||
-| HU07   | Crear álbum                     | [Ver]()|      |[Ver]()||
+| HU01   | Consultar catálogo de álbumes   |[Ver]()|       |[Ver](https://github.com/DSalamanca94/MISW-4203-DesarrolloMovil-Frontend/wiki/Tareas-HU01)||
+| HU02   | Consultar información detallada de álbumes|[Ver]()| |[Ver](https://github.com/DSalamanca94/MISW-4203-DesarrolloMovil-Frontend/wiki/Tareas-HU02)||
+| HU07   | Crear álbum                     | [Ver]()|      |[Ver](https://github.com/DSalamanca94/MISW-4203-DesarrolloMovil-Frontend/wiki/Tareas-HU07)||
 
 
 ## Evidencias Reuniones
