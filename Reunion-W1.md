@@ -7,10 +7,10 @@
 
 | Participantes                    | Asistió   | Motivo por no asistir |
 |----------------------------------|-----------|-----------------------|
-| David Felipe Salamanca Zambrano  |   SI      |                       |
-| Diego Alejandro Correa Díaz      |   SI      |                       |
-| Julio Cárdenas Sotelo            |   SI      |                       |
-| Luz Stella Ochoa Marin           |   SI      |                       |
+| David Felipe Salamanca Zambrano  |   **SI**      |                       |
+| Diego Alejandro Correa Díaz      |   **SI**      |                       |
+| Julio Cárdenas Sotelo            |   **SI**       |                       |
+| Luz Stella Ochoa Marin           |   **SI**       |                       |
 
 
 ### Desarrollo de la reunión
