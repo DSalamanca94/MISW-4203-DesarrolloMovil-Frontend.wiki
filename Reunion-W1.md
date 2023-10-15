@@ -1,12 +1,13 @@
 # **Bitácora de reunión W1** : Planeación
 
-| **Fecha** |**Hora Inicial** | **Hora Final** | **Forma reunirse** |
+| **Fecha** |**Hora Inicial** | **Hora Final** | **Forma Reunirse** |
 |-----------|-----------------|----------------|--------------------|
 |           |                 |                |  Teams             |
 
 
-### Participantes:
-* David Felipe Salamanca Zambrano
-* Diego Alejandro Correa Díaz
-* Julio Cárdenas Sotelo
-* Luz Stella Ochoa Marin
+| **Participantes**               |Asistió | Detalle por inasistencia   |
+|---------------------------------|--------|----------------------------|
+| David Felipe Salamanca Zambrano | SI     |                            | 
+* Diego Alejandro Correa Díaz     | SI     |                            | 
+* Julio Cárdenas Sotelo           | SI     |                            | 
+* Luz Stella Ochoa Marin          | SI     |                            | 
