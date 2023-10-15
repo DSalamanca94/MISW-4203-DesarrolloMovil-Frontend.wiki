@@ -61,10 +61,10 @@
 # Sprint #1
 
 ## Historias a desarrollar
-|ID      |  NOMBRE                         |Detalle| Tareas|PHU|
-|--------|---------------------------------|-------|-------|-------|
-| HU03   | Consultar listado de artistas   |[Ver](https://github.com/DSalamanca94/MISW-4203-DesarrolloMovil-Frontend/wiki/Detalle-HU03)|[Ver]() ||
-| HU04   | Consulta la información detalla de artistas |[Ver]()       |[Ver]()||
+|ID      |  NOMBRE                         |Detalle|Responsable Detalle| Tareas| PHU|
+|--------|---------------------------------|-------|-------------------|-------|-------|
+| HU03   | Consultar listado de artistas   |[Ver](https://github.com/DSalamanca94/MISW-4203-DesarrolloMovil-Frontend/wiki/Detalle-HU03)|[Ver]()| ||
+| HU04   | Consulta la información detalla de artistas |[Ver]() |      |[Ver]()||
 
 ## Evidencias Reuniones
 |Semana reunión| Evidencia |
@@ -75,11 +75,11 @@
 # Sprint #2
 
 ## Historias a desarrollar
-|ID      |  NOMBRE                         |Detalle| Tareas| PHU|
-|--------|---------------------------------|-------|-------|-------|
-| HU01   | Consultar catálogo de álbumes   |[Ver]()       |[Ver]()||
-| HU02   | Consultar información detallada de álbumes|[Ver]() |[Ver]()||
-| HU07   | Crear álbum                     | [Ver]()      |[Ver]()||
+|ID      |  NOMBRE                         |Detalle|Responsable Detalle |Tareas| PHU|
+|--------|---------------------------------|-------|--------------------|-------|-------|
+| HU01   | Consultar catálogo de álbumes   |[Ver]()|       |[Ver]()||
+| HU02   | Consultar información detallada de álbumes|[Ver]()| |[Ver]()||
+| HU07   | Crear álbum                     | [Ver]()|      |[Ver]()||
 
 
 ## Evidencias Reuniones
@@ -91,11 +91,11 @@
 # Sprint #3
 
 ## Historias a desarrollar
-|ID      |  NOMBRE                         |Detalle| Tareas| PHU1
-|--------|---------------------------------|-------|-------|-------|
-| HU08   | Asociar Track con un álbum      |[Ver]()       |[Ver]()||
-| HU09   | Comentar un álbum               |[Ver]()       |[Ver]()||
-| HU15   | Agregar un álbum a un artista   |[Ver]()       |[Ver]()||
+|ID      |  NOMBRE                         |Detalle|Responsable Detalle| Tareas| PHU1
+|--------|---------------------------------|-------|-------------------|-------|-------|
+| HU08   | Asociar Track con un álbum      |[Ver]()|       |[Ver]()||
+| HU09   | Comentar un álbum               |[Ver]() |      |[Ver]()||
+| HU15   | Agregar un álbum a un artista   |[Ver]() |      |[Ver]()||
 
 ## Evidencias Reuniones
 |Semana reunión| Evidencia |
