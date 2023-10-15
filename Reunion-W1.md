@@ -1,8 +1,8 @@
 # **Bitácora de reunión W1** 
 
-| **Fecha** |**Hora Inicial** | **Hora Final** | **Forma reunirse** | **Objetivo Reunión**                                        |
-|-----------|-----------------|----------------|--------------------|-------------------------------------------------------------|
-|           |                 |                |  Teams             | Planear el desarrollo de cada uno de los sprint             |
+| **Fecha**          |**Hora Inicial** | **Hora Final** | **Forma reunirse** | **Objetivo Reunión**                                        |
+|--------------------|-----------------|----------------|--------------------|-------------------------------------------------------------|
+|Octubre 13 de  2023 | 8:00 pm         | 9:30 pm        |  Teams             | Planear el desarrollo de cada uno de los sprint             |
 
 
 | Participantes                    | Asistió   | Motivo por no asistir |
