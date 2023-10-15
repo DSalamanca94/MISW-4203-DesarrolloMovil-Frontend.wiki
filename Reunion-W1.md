@@ -1,7 +1,10 @@
 # **BITACORA DE REUNION W1**
-| **Fecha** |  |
+| **Fecha** |              |
+|-----------|--------------|
 | **Hora Inicial** |  |
+|-----------|--------------|
 | **Hora Final** |  |
+|-----------|--------------|
 | **Forma reunirse** | Teams |
 
 ### Participantes:
