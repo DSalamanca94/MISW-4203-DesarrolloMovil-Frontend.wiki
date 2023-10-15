@@ -23,4 +23,4 @@
 | Asignación de las historias de usuario para detallar|                                          |                       |   
 | Asignación del desarrollo de las actividades de las HU|                                          |                       |   
 
- Elaborado: Luz Stella Ochoa  
+ **Elaborado** : Luz Stella Ochoa  
