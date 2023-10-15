@@ -19,11 +19,19 @@
 
 ## Ramas
            
-| Nombre rama          |  Propósito                   | Iteración|
+| Nombre rama          |  Propósito                   | Sprint|
 |----------------------|------------------------------|----------|
 | main                 |                              | Todas    |                               
 | desarrollo           |                              | Todas    |
-|                      |                              | 1        |
+| release-consultar-listado-artistas|                 | 1        |
+| release-consultar-detalle-artista|                  | 1        |
+| release-consultar-catalago-albumes|                 | 2        |
+| release-consultar-detalle-album         |           | 2        |
+| release-crear-album                     |           | 2        |
+| release-asociar-track-album             |           | 3        |
+| release-comentar-album                  |           | 3        |
+| release-agregar-album-artista           |           | 3        |
+
 # Sprint Inception
 
 ## User History Map
