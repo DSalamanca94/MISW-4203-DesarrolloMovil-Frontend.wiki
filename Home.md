@@ -72,7 +72,7 @@
 
  
 
-## **Metodologías** 
+### **Metodologías** 
 
 * GitFlow para la integración del desarrollo. 
 
