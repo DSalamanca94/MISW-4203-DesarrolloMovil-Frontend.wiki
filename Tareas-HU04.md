@@ -1,4 +1,4 @@
-# Tareas de la Historia de Usuario HU004
+# Tareas de la Historia de Usuario HU04
 
 | **Actividad**      | **Responsable** | **Tiempo** |
 |--------------------|-----------------|------------|
