@@ -61,11 +61,10 @@
 # Sprint #1
 
 ## Historias a desarrollar
-## BackLog
-|ID      |  NOMBRE                         |PHU    | Detalle| Tareas      | Sprint|
-|--------|---------------------------------|-------|--------|-------------|-----------|
-| HU03   | Consultar listado de artistas  |       | Ver    | Ver         | 1         |
-| HU04   | Consulta la información detalla de artistas |       | Ver    | Ver         | 1         |
+|ID      |  NOMBRE                         |PHU    |
+|--------|---------------------------------|-------|
+| HU03   | Consultar listado de artistas   |       | 
+| HU04   | Consulta la información detalla de artistas |       |
 
 ## Evidencias Reuniones
 |Semana reunión| Evidencia |
@@ -76,12 +75,11 @@
 # Sprint #2
 
 ## Historias a desarrollar
-## BackLog
-|ID      |  NOMBRE                         |PHU    | Detalle| Tareas      | Sprint|
-|--------|---------------------------------|-------|--------|-------------|-----------|
-| HU01   | Consultar catálogo de álbumes   |       | Ver    | Ver         | 2         |
-| HU02   | Consultar información detallada de álbumes|       | Ver    | Ver         | 2         |
-| HU07   | Crear álbum                     |       | Ver    | Ver         | 2         |
+|ID      |  NOMBRE                         |PHU    | 
+|--------|---------------------------------|-------|
+| HU01   | Consultar catálogo de álbumes   |       |
+| HU02   | Consultar información detallada de álbumes|       |
+| HU07   | Crear álbum                     |       |
 
 
 ## Evidencias Reuniones
@@ -93,12 +91,11 @@
 # Sprint #3
 
 ## Historias a desarrollar
-## BackLog
-|ID      |  NOMBRE                         |PHU    | Detalle| Tareas      | Sprint|
-|--------|---------------------------------|-------|--------|-------------|-----------|
-| HU08   | Asociar Track con un álbum      |       | Ver    | Ver         | 3         |
-| HU09   | Comentar un álbum               |       | Ver    | Ver         | 3         |
-| HU15   | Agregar un álbum a un artista   |       | Ver    | Ver         | 3         |
+|ID      |  NOMBRE                         |PHU    | 
+|--------|---------------------------------|-------|
+| HU08   | Asociar Track con un álbum      |       |
+| HU09   | Comentar un álbum               |       |
+| HU15   | Agregar un álbum a un artista   |       |
 
 ## Evidencias Reuniones
 |Semana reunión| Evidencia |
