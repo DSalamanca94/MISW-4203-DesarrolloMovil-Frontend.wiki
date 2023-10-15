@@ -11,3 +11,16 @@
 | Diego Alejandro Correa Díaz      |   SI      |                       |
 | Julio Cárdenas Sotelo            |   SI      |                       |
 | Luz Stella Ochoa Marin           |   SI      |                       |
+
+
+### Desarrollo de la reunión
+
+| **Actividades**                                       | **Desarrollo**                           | **Evidencia**         |
+|-------------------------------------------------------|------------------------------------------|-----------------------|
+| Selección de las 8 Historias de usuarios a desarrollar|                                          |                       |     
+| Selección de la Historia de Usuario Base y la estimación de la misma|                                          |                       | 
+| Estimación de las 8 Historias de usuario seleccionadas |                                          |                       | 
+| Asignación de las historias de usuario para detallar|                                          |                       |   
+| Asignación del desarrollo de las actividades de las HU|                                          |                       |   
+
+   
