@@ -36,14 +36,14 @@
 ## BackLog
 |ID      |  NOMBRE                         |PHU    |  Sprint|
 |--------|---------------------------------|-------|--------|
-| HU03   | Consultar listado de artistas   |       ||
-| HU04   | Consulta la información detalla de artistas |       |     | 
-| HU01   | Consultar catálogo de álbumes   |       | | 
-| HU02   | Consultar información detallada de álbumes|       |     | 
-| HU07   | Crear álbum                     |       | | 
-| HU08   | Asociar Track con un álbum      |       | | 
-| HU09   | Comentar un álbum               |       | |  
-| HU15   | Agregar un álbum a un artista   |       | | 
+| HU03   | Consultar listado de artistas   |       |1|
+| HU04   | Consulta la información detalla de artistas |       |1     | 
+| HU01   | Consultar catálogo de álbumes   |       |2 | 
+| HU02   | Consultar información detallada de álbumes|       | 2    | 
+| HU07   | Crear álbum                     |       |2 | 
+| HU08   | Asociar Track con un álbum      |       |3 | 
+| HU09   | Comentar un álbum               |       |3 |  
+| HU15   | Agregar un álbum a un artista   |       |3 | 
 
 
 ## Wireframe navegable
