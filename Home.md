@@ -77,9 +77,9 @@
 ## Historias a desarrollar
 |ID      |  NOMBRE                         |Detalle|Responsable Detalle |Tareas| PHU|
 |--------|---------------------------------|-------|--------------------|-------|-------|
-| HU01   | Consultar catálogo de álbumes   |[Ver]()|       |[Ver](https://github.com/DSalamanca94/MISW-4203-DesarrolloMovil-Frontend/wiki/Tareas-HU01)||
-| HU02   | Consultar información detallada de álbumes|[Ver]()| |[Ver](https://github.com/DSalamanca94/MISW-4203-DesarrolloMovil-Frontend/wiki/Tareas-HU02)||
-| HU07   | Crear álbum                     | [Ver]()|      |[Ver](https://github.com/DSalamanca94/MISW-4203-DesarrolloMovil-Frontend/wiki/Tareas-HU07)||
+| HU01   | Consultar catálogo de álbumes   |[Ver](https://github.com/DSalamanca94/MISW-4203-DesarrolloMovil-Frontend/wiki/Detalle-HU01)|       |[Ver](https://github.com/DSalamanca94/MISW-4203-DesarrolloMovil-Frontend/wiki/Tareas-HU01)||
+| HU02   | Consultar información detallada de álbumes|[Ver](https://github.com/DSalamanca94/MISW-4203-DesarrolloMovil-Frontend/wiki/Detalle-HU02)| |[Ver](https://github.com/DSalamanca94/MISW-4203-DesarrolloMovil-Frontend/wiki/Tareas-HU02)||
+| HU07   | Crear álbum                     | [Ver](https://github.com/DSalamanca94/MISW-4203-DesarrolloMovil-Frontend/wiki/Detalle-HU07)|      |[Ver](https://github.com/DSalamanca94/MISW-4203-DesarrolloMovil-Frontend/wiki/Tareas-HU07)||
 
 
 ## Evidencias Reuniones
@@ -93,9 +93,9 @@
 ## Historias a desarrollar
 |ID      |  NOMBRE                         |Detalle|Responsable Detalle| Tareas| PHU |
 |--------|---------------------------------|-------|-------------------|-------|-------|
-| HU08   | Asociar Track con un álbum      |[Ver]()|       |[Ver](https://github.com/DSalamanca94/MISW-4203-DesarrolloMovil-Frontend/wiki/Tareas-HU08)||
-| HU09   | Comentar un álbum               |[Ver]() |      |[Ver](https://github.com/DSalamanca94/MISW-4203-DesarrolloMovil-Frontend/wiki/Tareas-HU09)||
-| HU15   | Agregar un álbum a un artista   |[Ver]() |      |[Ver](https://github.com/DSalamanca94/MISW-4203-DesarrolloMovil-Frontend/wiki/Tareas-HU15)||
+| HU08   | Asociar Track con un álbum      |[Ver](https://github.com/DSalamanca94/MISW-4203-DesarrolloMovil-Frontend/wiki/Detalle-HU08)|       |[Ver](https://github.com/DSalamanca94/MISW-4203-DesarrolloMovil-Frontend/wiki/Tareas-HU08)||
+| HU09   | Comentar un álbum               |[Ver](https://github.com/DSalamanca94/MISW-4203-DesarrolloMovil-Frontend/wiki/Detalle-HU09) |      |[Ver](https://github.com/DSalamanca94/MISW-4203-DesarrolloMovil-Frontend/wiki/Tareas-HU09)||
+| HU15   | Agregar un álbum a un artista   |[Ver](https://github.com/DSalamanca94/MISW-4203-DesarrolloMovil-Frontend/wiki/Detalle-HU15) |      |[Ver](https://github.com/DSalamanca94/MISW-4203-DesarrolloMovil-Frontend/wiki/Tareas-HU15)||
 
 ## Evidencias Reuniones
 |Semana reunión| Evidencia |
