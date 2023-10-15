@@ -31,6 +31,7 @@
 |Imagen      |
 |------------|
 | ![image](https://github.com/DSalamanca94/MISW-4203-DesarrolloMovil-Frontend/assets/124503862/9f787a12-34dd-4a4b-b502-eacfda4b5842)|
+|https://miro.com/app/board/uXjVMsn_hF0=/?share_link_id=756292185026|
 
 ## BackLog
 |ID      |  NOMBRE                         |PHU    | Detalle| Tareas      | Iteración |
