@@ -1,9 +1,8 @@
 # **BITACORA DE REUNION W1**
-
-### Fecha: 
-### Hora Inicial: 
-### Hora Final: 
-### Forma reunirse:  Teams
+| **Fecha** |  |
+| **Hora Inicial** |  |
+| **Hora Final** |  |
+| **Forma reunirse** | Teams |
 
 ### Participantes:
 * David Felipe Salamanca Zambrano
