@@ -2,7 +2,7 @@
 
 | **Identificador** | **HU07** |
 |--------------------|-----------|
-|Nombre              | |
+|Nombre              | Crear Crear un álbum  |
 |Descripción         | | |   
 |                       | |
 |                       | |  
