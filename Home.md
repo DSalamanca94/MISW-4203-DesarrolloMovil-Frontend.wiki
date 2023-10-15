@@ -14,8 +14,8 @@
                
 | Nombre               |  Ubicación (url/directorio)  | Propósito                          |
 |----------------------|------------------------------|------------------------------------|
-| Repositorio BackEnd|     https://github.com/julio-c-s/BackVynils                      |                                    |
-| Repositorio FrontEnd|https://github.com/DSalamanca94/MISW-4203-DesarrolloMovil-Frontend|                                    |
+| Repositorio BackEnd|     https://github.com/julio-c-s/BackVynils| Se tiene almacenado el código del BackEnd|
+| Repositorio FrontEnd|https://github.com/DSalamanca94/MISW-4203-DesarrolloMovil-Frontend| Se tiene almacenado el código del FrontEnd, la wiki y el tablero|
 
 ## Ramas
            
