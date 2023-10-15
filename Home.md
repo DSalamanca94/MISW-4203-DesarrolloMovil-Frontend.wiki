@@ -109,8 +109,8 @@
 ## Historias a desarrollar
 |ID      |  NOMBRE                         |Detalle|Responsable Detalle| Tareas| PHU|
 |--------|---------------------------------|-------|-------------------|-------|-------|
-| HU03   | Consultar listado de artistas   |[Ver](https://github.com/DSalamanca94/MISW-4203-DesarrolloMovil-Frontend/wiki/Detalle-HU03)| Luz Stella Ochoa Marin  |[Ver](https://github.com/DSalamanca94/MISW-4203-DesarrolloMovil-Frontend/wiki/Tareas-HU03) | |
-| HU04   | Consulta la información detalla de artistas |[Ver](https://github.com/DSalamanca94/MISW-4203-DesarrolloMovil-Frontend/wiki/Detalle-HU04) |  Luz Stella Ochoa Marin     |[Ver](https://github.com/DSalamanca94/MISW-4203-DesarrolloMovil-Frontend/wiki/Tareas-HU04)||
+| HU03   | Consultar listado de artistas   |[Ver](https://github.com/DSalamanca94/MISW-4203-DesarrolloMovil-Frontend/wiki/Detalle-HU03)| Luz Stella Ochoa Marin  |[Ver](https://github.com/DSalamanca94/MISW-4203-DesarrolloMovil-Frontend/wiki/Tareas-HU03) | 8|
+| HU04   | Consulta la información detalla de artistas |[Ver](https://github.com/DSalamanca94/MISW-4203-DesarrolloMovil-Frontend/wiki/Detalle-HU04) |  Luz Stella Ochoa Marin     |[Ver](https://github.com/DSalamanca94/MISW-4203-DesarrolloMovil-Frontend/wiki/Tareas-HU04)|8|
 
 ## Evidencias Reuniones
 |Semana        | Bitácora  |  Elaborada por |
