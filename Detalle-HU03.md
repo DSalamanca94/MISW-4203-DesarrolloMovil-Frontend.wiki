@@ -1,4 +1,4 @@
-# DETALLE HISTORIA DE USUARIO
+# Detalle Historia Usuario 
 
 | **Identificador** | **HU003** |
 |--------------------|-----------|
