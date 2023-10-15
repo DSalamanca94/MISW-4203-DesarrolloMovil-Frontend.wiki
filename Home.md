@@ -99,10 +99,10 @@
 
 ## Evidencias Reuniones
 
-|Semana reunión| Evidencia |
-|--------------|-----------|
-|   W1         |           |
-|   W2         |           |
+|Semana reunión| Bitácora | Elaborada por        |
+|--------------|-----------|---------------------|
+|   W1         | [ver](https://github.com/DSalamanca94/MISW-4203-DesarrolloMovil-Frontend/wiki/Reunion-W1)|  Luz Stella Ochoa Marín|
+|   W2         |           |                             | 
 
 # Sprint #1
 
@@ -113,10 +113,10 @@
 | HU04   | Consulta la información detalla de artistas |[Ver](https://github.com/DSalamanca94/MISW-4203-DesarrolloMovil-Frontend/wiki/Detalle-HU04) |      |[Ver](https://github.com/DSalamanca94/MISW-4203-DesarrolloMovil-Frontend/wiki/Tareas-HU04)||
 
 ## Evidencias Reuniones
-|Semana reunión| Evidencia |
-|--------------|-----------|
-|   W3         |           |
-|   W4         |           |
+|Semana reunión| Bitácora  |  Elaborada por |
+|--------------|-----------|----------------|
+|   W3         |           |                |
+|   W4         |           |                |
 
 # Sprint #2
 
@@ -129,10 +129,10 @@
 
 
 ## Evidencias Reuniones
-|Semana reunión| Evidencia |
-|--------------|-----------|
-|   W5         |           |
-|   W6         |           |
+|Semana reunión| Bitácora  |  Elaborada por |
+|--------------|-----------|----------------|
+|   W5         |           |                |
+|   W6         |           |                |
 
 # Sprint #3
 
@@ -144,7 +144,8 @@
 | HU15   | Agregar un álbum a un artista   |[Ver](https://github.com/DSalamanca94/MISW-4203-DesarrolloMovil-Frontend/wiki/Detalle-HU15) |      |[Ver](https://github.com/DSalamanca94/MISW-4203-DesarrolloMovil-Frontend/wiki/Tareas-HU15)||
 
 ## Evidencias Reuniones
-|Semana reunión| Evidencia |
-|--------------|-----------|
-|   W7         |           |
-|   W8         |           |
+
+|Semana reunión| Bitácora  |  Elaborada por |
+|--------------|-----------|----------------|
+|   W7         |           |                |
+|   W8         |           |                |
