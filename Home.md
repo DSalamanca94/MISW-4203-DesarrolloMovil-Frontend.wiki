@@ -34,8 +34,8 @@
 |https://miro.com/app/board/uXjVMsn_hF0=/?share_link_id=756292185026|
 
 ## BackLog
-|ID      |  NOMBRE                         |PHU    | Detalle| Tareas      | Sprint|
-|--------|---------------------------------|-------|--------|-------------|-----------|
+|ID      |  NOMBRE                         |PHU    |  Sprint|
+|--------|---------------------------------|-------|--------|
 | HU03   | Consultar listado de artistas  |       | Ver    | Ver         | 1         |
 | HU04   | Consulta la información detalla de artistas |       | Ver    | Ver         | 1         |
 | HU01   | Consultar catálogo de álbumes   |       | Ver    | Ver         | 2         |
@@ -61,7 +61,7 @@
 # Sprint #1
 
 ## Historias a desarrollar
-|ID      |  NOMBRE                         |PHU    |
+|ID      |  NOMBRE                         |PHU    |Detalle| Tareas|
 |--------|---------------------------------|-------|
 | HU03   | Consultar listado de artistas   |       | 
 | HU04   | Consulta la información detalla de artistas |       |
@@ -75,7 +75,7 @@
 # Sprint #2
 
 ## Historias a desarrollar
-|ID      |  NOMBRE                         |PHU    | 
+|ID      |  NOMBRE                         |PHU    |Detalle| Tareas| 
 |--------|---------------------------------|-------|
 | HU01   | Consultar catálogo de álbumes   |       |
 | HU02   | Consultar información detallada de álbumes|       |
@@ -91,11 +91,11 @@
 # Sprint #3
 
 ## Historias a desarrollar
-|ID      |  NOMBRE                         |PHU    | 
-|--------|---------------------------------|-------|
-| HU08   | Asociar Track con un álbum      |       |
-| HU09   | Comentar un álbum               |       |
-| HU15   | Agregar un álbum a un artista   |       |
+|ID      |  NOMBRE                         |Detalle| Tareas| PHU1
+|--------|---------------------------------|-------|-------|-------|
+| HU08   | Asociar Track con un álbum      |       |||
+| HU09   | Comentar un álbum               |       |||
+| HU15   | Agregar un álbum a un artista   |       |||
 
 ## Evidencias Reuniones
 |Semana reunión| Evidencia |
