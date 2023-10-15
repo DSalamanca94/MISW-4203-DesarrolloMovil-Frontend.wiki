@@ -53,18 +53,18 @@
 | HU09   | Comentar un álbum               |       |3 |  
 | HU15   | Agregar un álbum a un artista   |       |3 | 
 
-## -Contrato
+## Contrato
 ### **Acuerdos** 
 
-*Nos comprometemos a reunirnos los martes a las 9pm para hacer la distribución del trabajo, trayendo leído cuales son las actividades de la semana. 
+* Nos comprometemos a reunirnos los martes a las 9pm para hacer la distribución del trabajo, trayendo leído cuales son las actividades de la semana. 
 
-*El equipo se compromete a cumplir con las actividades y tareas asignadas, entregando en las fechas pactadas, bajo los términos acordados con el equipo. 
+* El equipo se compromete a cumplir con las actividades y tareas asignadas, entregando en las fechas pactadas, bajo los términos acordados con el equipo. 
 
-*Hablar con tiempo acerca de los problemas que hemos resuelto las actividades a lo largo de la semana para poder solucionarlos con la mayor antelación. Evitar dejar acumular los problemas. 
+* Hablar con tiempo acerca de los problemas que hemos resuelto las actividades a lo largo de la semana para poder solucionarlos con la mayor antelación. Evitar dejar acumular los problemas. 
 
-*Trabajo Autónomo para el manejo de las nuevas tecnologías.  
+* Trabajo Autónomo para el manejo de las nuevas tecnologías.  
 
-*Se utilizará Slack como principal herramienta de comunicación y Microsoft Teams como la principal herramienta de llamadas. En caso de emergencias o de buscar a un compañero en específico se utilizará WhatsApp. 
+* Se utilizará Slack como principal herramienta de comunicación y Microsoft Teams como la principal herramienta de llamadas. En caso de emergencias o de buscar a un compañero en específico se utilizará WhatsApp. 
 
 *Respeto y Buena comunicación entre los integrantes del equipo, propiciar un buen ambiente de trabajo en las reuniones. 
 
