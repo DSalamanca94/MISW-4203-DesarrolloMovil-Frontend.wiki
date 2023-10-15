@@ -63,7 +63,7 @@
 ## Historias a desarrollar
 |ID      |  NOMBRE                         |PHU    |Detalle| Tareas|
 |--------|---------------------------------|-------|-------|-------|
-| HU03   | Consultar listado de artistas   |       |(Ver)[https://github.com/DSalamanca94/MISW-4203-DesarrolloMovil-Frontend/wiki/Detalle-HU03] ||
+| HU03   | Consultar listado de artistas   |       |[er](https://github.com/DSalamanca94/MISW-4203-DesarrolloMovil-Frontend/wiki/Detalle-HU03) ||
 | HU04   | Consulta la información detalla de artistas |       |||
 
 ## Evidencias Reuniones
