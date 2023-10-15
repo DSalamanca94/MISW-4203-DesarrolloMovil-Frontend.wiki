@@ -99,7 +99,7 @@
 
 ## Evidencias Reuniones
 
-|Semana reunión| Bitácora | Elaborada por        |
+|Semana        | Bitácora | Elaborada por        |
 |--------------|-----------|---------------------|
 |   W1         | [ver](https://github.com/DSalamanca94/MISW-4203-DesarrolloMovil-Frontend/wiki/Reunion-W1)|  Luz Stella Ochoa Marín|
 |   W2         |           |                             | 
@@ -113,7 +113,7 @@
 | HU04   | Consulta la información detalla de artistas |[Ver](https://github.com/DSalamanca94/MISW-4203-DesarrolloMovil-Frontend/wiki/Detalle-HU04) |      |[Ver](https://github.com/DSalamanca94/MISW-4203-DesarrolloMovil-Frontend/wiki/Tareas-HU04)||
 
 ## Evidencias Reuniones
-|Semana reunión| Bitácora  |  Elaborada por |
+|Semana        | Bitácora  |  Elaborada por |
 |--------------|-----------|----------------|
 |   W3         |           |                |
 |   W4         |           |                |
@@ -129,7 +129,7 @@
 
 
 ## Evidencias Reuniones
-|Semana reunión| Bitácora  |  Elaborada por |
+|Semana        | Bitácora  |  Elaborada por |
 |--------------|-----------|----------------|
 |   W5         |           |                |
 |   W6         |           |                |
@@ -145,7 +145,7 @@
 
 ## Evidencias Reuniones
 
-|Semana reunión| Bitácora  |  Elaborada por |
+|Semana        | Bitácora  |  Elaborada por |
 |--------------|-----------|----------------|
 |   W7         |           |                |
 |   W8         |           |                |
