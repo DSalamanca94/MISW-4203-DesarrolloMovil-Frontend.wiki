@@ -91,7 +91,7 @@
 # Sprint #3
 
 ## Historias a desarrollar
-|ID      |  NOMBRE                         |Detalle|Responsable Detalle| Tareas| PHU1
+|ID      |  NOMBRE                         |Detalle|Responsable Detalle| Tareas| PHU |
 |--------|---------------------------------|-------|-------------------|-------|-------|
 | HU08   | Asociar Track con un álbum      |[Ver]()|       |[Ver]()||
 | HU09   | Comentar un álbum               |[Ver]() |      |[Ver]()||
