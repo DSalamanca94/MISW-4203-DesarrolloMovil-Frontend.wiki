@@ -34,16 +34,16 @@
 |https://miro.com/app/board/uXjVMsn_hF0=/?share_link_id=756292185026|
 
 ## BackLog
-|ID      |  NOMBRE                         |PHU    | Detalle| Tareas      | Iteración |
+|ID      |  NOMBRE                         |PHU    | Detalle| Tareas      | Sprint|
 |--------|---------------------------------|-------|--------|-------------|-----------|
-| HU01   |  Consultar catálogo de álbumes  |       | Ver    | Ver         | 1         |
-| HU02   |  Consulta la información detalla de un álbum                                |       | Ver    | Ver         | 1         |
-| HU03   |                                 |       | Ver    | Ver         | 2         |
-| HU04   |                                 |       | Ver    | Ver         | 2         |
-| HU05   |                                 |       | Ver    | Ver         | 2         |
-| HU06   |                                 |       | Ver    | Ver         | 3         |
-| HU07   |                                 |       | Ver    | Ver         | 3         |
-| HU08   |                                 |       | Ver    | Ver         | 3         |
+| HU03   | Consultar listado de artistas  |       | Ver    | Ver         | 1         |
+| HU04   | Consulta la información detalla de artistas |       | Ver    | Ver         | 1         |
+| HU01   | Consultar catálogo de álbumes   |       | Ver    | Ver         | 2         |
+| HU02   | Consultar información detallada de álbumes|       | Ver    | Ver         | 2         |
+| HU07   | Crear álbum                     |       | Ver    | Ver         | 2         |
+| HU08   | Asociar Track con un álbum      |       | Ver    | Ver         | 3         |
+| HU09   | Comentar un álbum               |       | Ver    | Ver         | 3         |
+| HU15   | Agregar un álbum a un artista   |       | Ver    | Ver         | 3         |
 
 
 ## Wireframe navegable
