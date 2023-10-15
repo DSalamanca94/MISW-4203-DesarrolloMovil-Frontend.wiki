@@ -2,7 +2,7 @@
 
 | **Fecha** |**Hora Inicial** | **Hora Final** | **Forma reunirse** | **Objetivo Reunión**                                        |
 |-----------|-----------------|----------------|--------------------|-------------------------------------------------------------|
-|           |                 |                |  Teams             | Planeación del sprint inception.                            |
+|           |                 |                |  Teams             | Planear el desarrollo de cada uno de los sprint             |
 
 
 | Participantes                    | Asistió   | Motivo por no asistir |
@@ -19,7 +19,7 @@
 |-------------------------------------------------------|------------------------------------------|-----------------------|
 | Selección de las 8 Historias de usuarios a desarrollar|                                          |                       |     
 | Selección de la Historia de Usuario Base y la estimación de la misma|                                          |                       | 
-| Estimación de las 8 Historias de usuario seleccionadas |                                          |                       | 
+| Estimación de las 8 Historias de usuario seleccionadas |                                         |                       | 
 | Asignación de las historias de usuario para detallar|                                          |                       |   
 | Asignación del desarrollo de las actividades de las HU|                                          |                       |   
 
