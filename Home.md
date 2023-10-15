@@ -36,14 +36,14 @@
 ## BackLog
 |ID      |  NOMBRE                         |PHU    |  Sprint|
 |--------|---------------------------------|-------|--------|
-| HU03   | Consultar listado de artistas  |       | Ver    | Ver         | 1         |
-| HU04   | Consulta la información detalla de artistas |       | Ver    | Ver         | 1         |
-| HU01   | Consultar catálogo de álbumes   |       | Ver    | Ver         | 2         |
-| HU02   | Consultar información detallada de álbumes|       | Ver    | Ver         | 2         |
-| HU07   | Crear álbum                     |       | Ver    | Ver         | 2         |
-| HU08   | Asociar Track con un álbum      |       | Ver    | Ver         | 3         |
-| HU09   | Comentar un álbum               |       | Ver    | Ver         | 3         |
-| HU15   | Agregar un álbum a un artista   |       | Ver    | Ver         | 3         |
+| HU03   | Consultar listado de artistas   |       ||
+| HU04   | Consulta la información detalla de artistas |       |     | 
+| HU01   | Consultar catálogo de álbumes   |       | | 
+| HU02   | Consultar información detallada de álbumes|       |     | 
+| HU07   | Crear álbum                     |       | | 
+| HU08   | Asociar Track con un álbum      |       | | 
+| HU09   | Comentar un álbum               |       | |  
+| HU15   | Agregar un álbum a un artista   |       | | 
 
 
 ## Wireframe navegable
@@ -62,9 +62,9 @@
 
 ## Historias a desarrollar
 |ID      |  NOMBRE                         |PHU    |Detalle| Tareas|
-|--------|---------------------------------|-------|
-| HU03   | Consultar listado de artistas   |       | 
-| HU04   | Consulta la información detalla de artistas |       |
+|--------|---------------------------------|-------|-------|-------|
+| HU03   | Consultar listado de artistas   |       | ||
+| HU04   | Consulta la información detalla de artistas |       |||
 
 ## Evidencias Reuniones
 |Semana reunión| Evidencia |
@@ -76,10 +76,10 @@
 
 ## Historias a desarrollar
 |ID      |  NOMBRE                         |PHU    |Detalle| Tareas| 
-|--------|---------------------------------|-------|
-| HU01   | Consultar catálogo de álbumes   |       |
-| HU02   | Consultar información detallada de álbumes|       |
-| HU07   | Crear álbum                     |       |
+|--------|---------------------------------|-------|-------|-------|
+| HU01   | Consultar catálogo de álbumes   |       |||
+| HU02   | Consultar información detallada de álbumes|       |||
+| HU07   | Crear álbum                     |       |||
 
 
 ## Evidencias Reuniones
