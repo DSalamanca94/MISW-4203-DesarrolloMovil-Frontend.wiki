@@ -7,7 +7,7 @@
 |Criterios de aceptación|Al seleccionar el menú artistas, se despliega una pantalla con el listado de todos los artistas que se encuentra en la app. El cual muestra una tabla con las siguientes columnas : |   
 |                       | Imagen con "Foto" del artista. |
 |                       | Un control Input No editable con el "Nombre" del artista. |
-|                       | Un control textarea No editable con la "Descripción" del artista.|  
 |                       | Un control Input No editable con la  "Fecha de nacimiento" del artista. |
+|                       | Un control textarea No editable con la "Descripción" del artista.|  
 |                       | La tabla debe mostrar máximo 5 registros y con implementación de paginación.   |                
 |Mockups                |EN PROCESO |
