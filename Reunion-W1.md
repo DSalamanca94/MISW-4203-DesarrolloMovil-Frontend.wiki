@@ -1,4 +1,4 @@
-# **BITACORA DE REUNION W1**
+# **Bitácora de reunión W1**
 
 | **Fecha** |**Hora Inicial** | **Hora Final** | **Forma reunirse** |
 |-----------|-----------------|----------------|--------------------|
