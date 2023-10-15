@@ -18,7 +18,7 @@
 | **Actividades**                                       | **Desarrollo**                           | **Evidencia**         |
 |-------------------------------------------------------|------------------------------------------|-----------------------|
 | Selección de las 8 Historias de usuarios a desarrollar|                                          |                       |     
-| Selección de la Historia de Usuario Base y la estimación de la misma|                                          |                       | 
+| Selección de la Historia de Usuario Base y la estimación de la misma| La HU Base fue la HU07-Crear álbum, con una estimación de 13 puntos.                                           |                       | 
 | Estimación de las 8 Historias de usuario seleccionadas |                                         |                       | 
 | Asignación de las historias de usuario para detallar|                                          |                       |   
 | Asignación del desarrollo de las actividades de las HU|                                          |                       |   
