@@ -1,8 +1,8 @@
-# Detalle Historia Usuario 
+# Tareas Historia de Usuario HU09
 
-| **Identificador** | **HU08** |
-|--------------------|-----------|
-|Nombre              | Asociar tracks con un álbum.  |
-|Descripción         | Como coleccionista quiero agregar tracks a un álbum para actualizar el catálogo.|   
-| Criterios de aceptación. | <ol><li>Debe haber una lista donde se muestren los tracks .</li><li>Debe haber un botón donde se pueda agregar mas tracks a la lista.</li><li>Cada Track debe poderse eliminar.</ol>|                
-|Mockups                | |
+| **Actividad**      | **Responsable** | **Tiempo** |
+|--------------------|-----------------|------------|
+| Editar la vista de track para poder editar los objetos de tipo album.   |  TBD |   0.5 |
+| Modificar el formulario en creación/modificación  para asociar tracks.  |  TBD |   3 |
+| Modificar el formulario en lectura para mostrar tracks .                |  TBD |   2 |
+| Habilitar el endpoint para poder llamarlo.  |  TBD |   1 |
