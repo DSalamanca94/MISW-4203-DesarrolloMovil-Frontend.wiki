@@ -93,9 +93,9 @@
 * En caso de que algún integrante tenga algún tipo de compromiso que le impida reunirse o entregar el trabajo acordado para el día deberá comprometerse entregar el trabajo antes para no atrasar el trabajo de los demás integrantes. 
 
 ## Wireframe navegable
-|URL         |
+|**URL**         |
 |------------|
-|            |
+|   En desarrollo..         |
 
 ## Evidencias Reuniones
 
