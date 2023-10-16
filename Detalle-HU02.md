@@ -4,7 +4,7 @@
 |--------------------|-----------|
 |Nombre              |Consultar la información detallada de un álbum |
 |Descripción         | Como usuario visitante quiero ver el detalle de un álbum para ampliar la información sobre él|    
-|            |Debe mostrar el nombre del álbum seleccionado|
+|Criterios de aceptación|Debe mostrar el nombre del álbum seleccionado|
 |            |Debe mostrar la caratula del álbum seleccionado|
 |            |Debe mostrar el género del álbum|
 |            |Debe mostrar el nombre del Autor|
