@@ -2,9 +2,9 @@
 
 | **Identificador** | **HU001** |
 |--------------------|-----------|
-|Nombre              | |
-|Descripción         | | |   
-|                       | |
-|                       | |  
-|                       |    |                
-|Mockups                ||
+|Nombre      |Consultar catálogo de álbumes|
+|Descripción |Como usuario visitante quiero navegar el catálogo de los álbumes para escoger los que más me interesan.|   
+|            ||
+|            ||  
+|            ||                
+|Mockups     ||
