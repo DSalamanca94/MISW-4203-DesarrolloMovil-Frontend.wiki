@@ -10,4 +10,4 @@
 |            |Debe mostrar el nombre del Autor|
 |            |Debe mostrar la lista de Tracks relacionadas al álbum con su duración|
 |            |La pantalla debe tener un botón para volver a la pantalla anterior|
-|Mockups                ||
+|Mockups                |En progreso...|
