@@ -4,7 +4,7 @@
 |--------------------|-----------|
 |Nombre              | Consultar el listado de artistas|
 |Descripción         | Como usuario visitante quiero ver el listado de artistas para escoger lo que más me interesa. |
-|Criterios de aceptación|Al seleccionar el menú artistas, se despliega una pantalla con el listado de todos los artistas que se encuentra en la app. La cual muestra los artistas con la siguiente información : |   
+|Criterios de aceptación|Al seleccionar el menú artistas, se despliega una pantalla con el listado de todos los artistas que se encuentra en la app, distribuidos en 2 columnas. Mostrando los artistas con la siguiente información : |   
 |                       | Un titulo "Artistas" en la parte superior. |
 |                       | Un botón de acción al lado derecho del título, para regresar al Home. |
 |                       | Imagen con "Foto" del artista.|
