@@ -2,9 +2,9 @@
 
 | **Actividad**      | **Responsable** | **Tiempo** |
 |--------------------|-----------------|------------|
-|Crear Formulario    |                 |      4 h      |
-|Hacer pruebas de validacion al backend   |               |     2h         |
-|Hacer la peticion con el backend    |                 |    1h        |
-|Desarrollar Tests    |                 |    5h        |
-|Validacion de datos   |                 |    1h        |
-|Despliegue a Main    |                 |      1h      |
+|Crear Formulario    |Julio Cardenas|      4 h      |
+|Hacer pruebas de validacion al backend   |Julio Cardenas|     2h         |
+|Hacer la peticion con el backend    |David Salamanca|    1h        |
+|Desarrollar Tests    |David Salamanca|    5h        |
+|Validacion de datos   |David Salamanca|    1h        |
+|Despliegue a Main    |David Salamanca y  Julio Cardenas|      1h      |
