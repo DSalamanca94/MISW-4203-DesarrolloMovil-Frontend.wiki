@@ -7,5 +7,5 @@
 |Criterios de aceptación|Al seleccionar el menú artistas, se despliega una pantalla con el listado de todos los artistas que se encuentra en la app. La cual muestra los artistas con la siguiente información : |   
 |                       | Imagen con "Foto" del artista, en la parte de arriba |
 |                       | Un label con el "Nombre" del artista. |
-|                       | Un botón de acción "Ver +" para ver la información detallada del artista. |
+|                       | Al accionar sobre la foto de cada artista se puede ver información detallada del mismo. |
 |Mockups                |![Artistas](https://github.com/DSalamanca94/MISW-4203-DesarrolloMovil-Frontend/assets/124503862/feb2f876-a6a0-4590-853b-e18f946f026b) |
