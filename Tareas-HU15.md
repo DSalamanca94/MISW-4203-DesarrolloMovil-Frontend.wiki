@@ -2,8 +2,7 @@
 
 | **Actividad**      | **Responsable** | **Tiempo** |
 |--------------------|-----------------|------------|
-|Crear Formulario    ||            |
-|Desarrollo de  Test|||
+|Crear Vista para añadir Album a Artista|||
+|Desarrollar Test|||
 |Despliegue a Main|||
-|Funcion de validacion de formulario|||
-|Peticion con el backend|||
+|Peticion con backend para añadir album|||
