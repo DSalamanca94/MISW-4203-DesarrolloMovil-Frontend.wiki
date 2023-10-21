@@ -95,7 +95,7 @@
 ## Wireframe navegable
 |**URL**         |
 |------------|
-|   En desarrollo..         |
+|   [Ver  ](https://www.figma.com/community/file/1297380430384204784/prototipo-misw-4203-desarrollomovil-frontend)       |
 
 ## Evidencias Reuniones
 
