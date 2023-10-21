@@ -2,9 +2,9 @@
 
 | **Actividad**      | **Responsable** | **Tiempo** |
 |--------------------|-----------------|------------|
-|Crear Formulario    |                 |            |
-|Hacer pruebas de validacion al backend   |                 |            |
-|Hacer la peticion con el backend    |                 |            |
-|Desarrollar Tests    |                 |            |
-|Validacion de datos   |                 |            |
-|Despliegue a Main    |                 |            |
+|Crear Formulario    |                 |      4 h      |
+|Hacer pruebas de validacion al backend   |               |     2h         |
+|Hacer la peticion con el backend    |                 |    1h        |
+|Desarrollar Tests    |                 |    5h        |
+|Validacion de datos   |                 |    1h        |
+|Despliegue a Main    |                 |      1h      |
