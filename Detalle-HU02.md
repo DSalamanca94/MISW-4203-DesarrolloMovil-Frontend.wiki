@@ -10,7 +10,6 @@
 |            |Debe mostrar el nombre del Autor|
 |            |Debe mostrar la lista de Tracks relacionadas al álbum con su duración|
 |            |La pantalla debe tener un botón para volver a la pantalla anterior|
-|Mockups                |
-<img width="201" alt="Screenshot 2023-10-20 211215" src="https://github.com/DSalamanca94/MISW-4203-DesarrolloMovil-Frontend/assets/124537880/aa0ba94d-7901-4031-8f68-f0ea2c2cad6f"> 
+|Mockups                |<img width="201" alt="Screenshot 2023-10-20 211215" src="https://github.com/DSalamanca94/MISW-4203-DesarrolloMovil-Frontend/assets/124537880/aa0ba94d-7901-4031-8f68-f0ea2c2cad6f"> 
 <img width="199" alt="Screenshot 2023-10-20 211229" src="https://github.com/DSalamanca94/MISW-4203-DesarrolloMovil-Frontend/assets/124537880/372920fd-008e-4132-aef7-67bd22cf6111">|
 
