@@ -48,7 +48,7 @@
 | HU04   | Consulta la información detalla de artistas |  8     |1     | 
 | HU01   | Consultar catálogo de álbumes   |  8     |2 | 
 | HU02   | Consultar información detallada de álbumes|   9    | 2    | 
-| HU07   | Crear álbum                     |  13     |2 | 
+| HU07   | Crear álbum                     |  8     |2 | 
 | HU08   | Asociar Track con un álbum      |  6     |3 | 
 | HU09   | Comentar un álbum               |  6     |3 |  
 | HU15   | Agregar un álbum a un artista   |   6    |3 | 
