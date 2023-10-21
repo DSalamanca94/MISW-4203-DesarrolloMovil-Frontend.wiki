@@ -8,4 +8,4 @@
 |                       | Imagen con "Foto" del artista, en la parte de arriba |
 |                       | Un label con el "Nombre" del artista. |
 |                       | Un botón de acción "Ver +" para ver la información detallada del artista. |
-|Mockups                |EN PROCESO |
+|Mockups                |![Artistas](https://github.com/DSalamanca94/MISW-4203-DesarrolloMovil-Frontend/assets/124503862/feb2f876-a6a0-4590-853b-e18f946f026b) |
