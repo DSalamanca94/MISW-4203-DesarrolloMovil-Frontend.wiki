@@ -102,7 +102,7 @@
 |Semana        | Bitácora | Elaborada por        |
 |--------------|-----------|---------------------|
 |   W1         | [ver](https://github.com/DSalamanca94/MISW-4203-DesarrolloMovil-Frontend/wiki/Reunion-W1)|  Luz Stella Ochoa Marín|
-|   W2         |           |                             | 
+|   W2         | [ver](https://github.com/DSalamanca94/MISW-4203-DesarrolloMovil-Frontend/wiki/Reunion-W2)|  Diego Alejandro Correa Diaz| 
 
 # Sprint #1
 
