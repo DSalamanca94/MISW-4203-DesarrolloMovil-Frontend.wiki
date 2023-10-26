@@ -8,7 +8,7 @@
 ### Ramas
 | Nombre rama |  Propósito |
 | ---- | ---- |
-| master/main | Esta rama principal será utilizada para almacenar las versiones más estables de la aplicación. El código de "producción". Solo se puede ingresar código en esta mediante pull requests desde la rama develop|
+| main | Esta rama principal será utilizada para almacenar las versiones más estables de la aplicación. El código de "producción". Solo se puede ingresar código en esta mediante pull requests desde la rama develop|
 | develop | Esta rama la de desarrollo, aquella que se usará para contener las versiones de desarrollo y donde podrán converger las "feature branches". El código estable de esta rama será enviado hacia la rama principal |
 | feature/"feature-name"-#"issue-number" | Corresponde a las feature branches que usará el equipo como mecanismo de desarrollo de las funcionalidades de la aplicación. Por lo general estarán asociadas a un issue y pull requests. Todo cambio en estas ramas solo se puede enviar hacia la rama develop mediante un pull request. |
 
