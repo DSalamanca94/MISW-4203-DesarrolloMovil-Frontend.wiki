@@ -121,7 +121,7 @@
 ### Matriz Restrospectiva
 https://miro.com/app/board/uXjVNU_BAXg=/?share_link_id=15786966127
 ### Video Reunion Retrospectiva
-
+https://uniandes.sharepoint.com/:v:/s/MISO2023OCT-DEC/ESEu7wjocwpHkE6Vv8HnQvQBszMzNDQOtyKFxmIygno8_g?e=HvCwbA
 
 
 # Sprint #2
