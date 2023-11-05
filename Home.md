@@ -115,7 +115,7 @@
 ## Evidencias Reuniones
 |Semana        | Bitácora  |  Elaborada por |
 |--------------|-----------|----------------|
-|   W3         |[ver]()|Diego Alejandro Correa Diaz|
+|   W3         |[ver](https://github.com/DSalamanca94/MISW-4203-DesarrolloMovil-Frontend/wiki/Reunion-W3)|Diego Alejandro Correa Diaz|
 |   W4         |[ver]()|Diego Alejandro Correa Diaz|
 
 ### Matriz Restrospectiva
