@@ -115,8 +115,8 @@
 ## Evidencias Reuniones
 |Semana        | Bitácora  |  Elaborada por |
 |--------------|-----------|----------------|
-|   W3         |           |                |
-|   W4         |           |                |
+|   W3         |[ver]()|Diego Alejandro Correa Diaz|
+|   W4         |[ver]()|Diego Alejandro Correa Diaz|
 
 ### Matriz Restrospectiva
 https://miro.com/app/board/uXjVNU_BAXg=/?share_link_id=15786966127
