@@ -2,7 +2,7 @@
 
 | **Fecha**          |**Hora Inicial** | **Hora Final** | **Forma reunirse** | **Objetivo Reunión**                                        |
 |--------------------|-----------------|----------------|--------------------|-------------------------------------------------------------|
-|Octubre 13 de  2023 | 8:00 pm         | 9:30 pm        |  Teams             | Planear el desarrollo de cada uno de los sprint             |
+|Octubre 29 de  2023 | 7:30 pm         | 9:30 pm        |  Teams             | Planear el desarrollo de cada uno de los sprint             |
 
 
 | Participantes                    | Asistió   | Motivo por no asistir |
