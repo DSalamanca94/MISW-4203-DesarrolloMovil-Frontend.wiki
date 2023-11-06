@@ -116,7 +116,7 @@
 |Semana        | Bitácora  |  Elaborada por |
 |--------------|-----------|----------------|
 |   W3         |[ver](https://github.com/DSalamanca94/MISW-4203-DesarrolloMovil-Frontend/wiki/Reunion-W3)|Diego Alejandro Correa Diaz|
-|   W4         |[ver](https://github.com/DSalamanca94/MISW-4203-DesarrolloMovil-Frontend/wiki/Reunion-W3)|Diego Alejandro Correa Diaz|
+|   W4         |[ver](https://github.com/DSalamanca94/MISW-4203-DesarrolloMovil-Frontend/wiki/Reunion-W4)|Diego Alejandro Correa Diaz|
 
 ### Matriz Restrospectiva
 https://miro.com/app/board/uXjVNU_BAXg=/?share_link_id=15786966127
