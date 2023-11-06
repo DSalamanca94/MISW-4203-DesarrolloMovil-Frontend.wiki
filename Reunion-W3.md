@@ -2,7 +2,7 @@
 
 | **Fecha**          |**Hora Inicial** | **Hora Final** | **Forma reunirse** | **Objetivo Reunión**                                        |
 |--------------------|-----------------|----------------|--------------------|-------------------------------------------------------------|
-|Octubre 29 de  2023 | 7:30 pm         | 9:30 pm        |  Teams             | Planear el desarrollo de cada uno de los sprint             |
+|Octubre 29 de  2023 | 7:30 pm         | 9:30 pm        |  Teams             | Retrospectiva             |
 
 
 | Participantes                    | Asistió   | Motivo por no asistir |
@@ -18,4 +18,6 @@
 | **Actividades**                                       | **Desarrollo**                           | **Evidencia**         |
 |-------------------------------------------------------|------------------------------------------|-----------------------|
 | Retrospectiva de equipo| El equipo se reunió para realizar la retrospectiva del equipo para poder mejorar como equipo | |
- **Elaborado** : Diego Alejandro Correa Diaz  
+ 
+
+**Elaborado** : Diego Alejandro Correa Diaz  
