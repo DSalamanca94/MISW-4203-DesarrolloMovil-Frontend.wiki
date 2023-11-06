@@ -161,7 +161,7 @@ https://uniandes.sharepoint.com/:v:/s/MISO2023OCT-DEC/ESEu7wjocwpHkE6Vv8HnQvQBsz
 ![class-diagram-2 (1)](https://github.com/DSalamanca94/MISW-4203-DesarrolloMovil-Frontend/assets/124537880/ee7eb22b-3a44-440f-874c-ad33fd687fda)
 
 ### Diagrama de Componentes
+<img width="477" alt="ArqGeneral" src="https://github.com/DSalamanca94/MISW-4203-DesarrolloMovil-Frontend/assets/124537880/593c614b-98de-4a28-869f-e433d5015d1a">
 
-![arqu](https://github.com/DSalamanca94/MISW-4203-DesarrolloMovil-Frontend/assets/124537880/01e5da53-fa45-402a-a1cf-6e567733baa3)
 
 
