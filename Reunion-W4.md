@@ -17,7 +17,7 @@
 
 | **Actividades**                                       | **Desarrollo**                           | **Evidencia**         |
 |-------------------------------------------------------|------------------------------------------|-----------------------|
-| Revisión de actividades para el sprint 1| El equipo se reunió para revisar las actividades pendientes y así poder organizar al equipo | Tablero de actividades|
+| Revisión de actividades para el sprint 1| El equipo se reunió para revisar las actividades pendientes y así poder organizar al equipo | [Tablero de actividades](https://github.com/users/DSalamanca94/projects/4/views/2)|
 
 
  **Elaborado** : Diego Alejandro Correa Diaz  
