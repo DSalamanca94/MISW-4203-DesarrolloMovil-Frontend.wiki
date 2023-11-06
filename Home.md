@@ -113,9 +113,8 @@
 | HU04   | Consulta la información detalla de artistas |[Ver](https://github.com/DSalamanca94/MISW-4203-DesarrolloMovil-Frontend/wiki/Detalle-HU04) |  Luz Stella Ochoa Marin     |[Ver](https://github.com/DSalamanca94/MISW-4203-DesarrolloMovil-Frontend/wiki/Tareas-HU04)|8|
 
 ## Documento de pruebas
-[Ver documento de pruebas](
-[Plan de pruebas - Vinilos.pdf](https://github.com/DSalamanca94/MISW-4203-DesarrolloMovil-Frontend/files/13263039/Plan.de.pruebas.-.Vinilos.pdf)
-)
+[Ver documento de pruebas](https://github.com/DSalamanca94/MISW-4203-DesarrolloMovil-Frontend/files/13263039/Plan.de.pruebas.-.Vinilos.pdf)
+
 
 ## Evidencias Reuniones
 |Semana        | Bitácora  |  Elaborada por |
