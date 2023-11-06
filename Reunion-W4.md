@@ -2,7 +2,7 @@
 
 | **Fecha**          |**Hora Inicial** | **Hora Final** | **Forma reunirse** | **Objetivo Reunión**                                        |
 |--------------------|-----------------|----------------|--------------------|-------------------------------------------------------------|
-|Octubre 30 de  2023 | 8:30 pm         | 9:30 pm        |  Teams             | Planear el desarrollo de cada uno de los sprint             |
+|Octubre 30 de  2023 | 8:30 pm         | 9:30 pm        |  Teams             | Planear actividades para el sprint 1             |
 
 
 | Participantes                    | Asistió   | Motivo por no asistir |
@@ -18,4 +18,6 @@
 | **Actividades**                                       | **Desarrollo**                           | **Evidencia**         |
 |-------------------------------------------------------|------------------------------------------|-----------------------|
 | Revisión de actividades para el sprint 1| El equipo se reunió para revisar las actividades pendientes y así poder organizar al equipo | Tablero de actividades|
+
+
  **Elaborado** : Diego Alejandro Correa Diaz  
