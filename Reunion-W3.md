@@ -17,7 +17,8 @@
 
 | **Actividades**                                       | **Desarrollo**                           | **Evidencia**         |
 |-------------------------------------------------------|------------------------------------------|-----------------------|
-| Retrospectiva de equipo| El equipo se reunió para realizar la retrospectiva del equipo para poder mejorar como equipo | |
+| Retrospectiva de equipo| El equipo se reunió para realizar la retrospectiva del equipo para poder mejorar como equipo |
+![image](https://github.com/DSalamanca94/MISW-4203-DesarrolloMovil-Frontend/assets/124226083/11d5d54c-3655-4f7d-a983-fbb481bad451) |
  
 
 **Elaborado** : Diego Alejandro Correa Diaz  
