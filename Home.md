@@ -141,7 +141,7 @@ https://uniandes.sharepoint.com/:v:/s/MISO2023OCT-DEC/ESEu7wjocwpHkE6Vv8HnQvQBsz
 ## Evidencias Reuniones
 |Semana        | Bitácora  |  Elaborada por |
 |--------------|-----------|----------------|
-|   W5         |           |                |
+|   W5         |[Ver](https://github.com/DSalamanca94/MISW-4203-DesarrolloMovil-Frontend/wiki/Reunion-W5)| Diego Alejandro Correa Díaz|
 |   W6         |           |                |
 
 # Sprint #3
