@@ -1,6 +1,6 @@
 # Documentación del Proyecto 
 
-## Grupo #
+## Grupo # 18
 
 ## Miembros del Equipo:
 |Nombre   | Email  | Rol       |
