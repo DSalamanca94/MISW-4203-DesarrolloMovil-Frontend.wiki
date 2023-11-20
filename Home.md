@@ -145,6 +145,8 @@ https://miro.com/app/board/uXjVNU_BAXg=/?share_link_id=15786966127
 |   W5         |[Ver](https://github.com/DSalamanca94/MISW-4203-DesarrolloMovil-Frontend/wiki/Reunion-W5)| Diego Alejandro Correa Díaz|
 |   W6         |[Ver](https://github.com/DSalamanca94/MISW-4203-DesarrolloMovil-Frontend/wiki/Reunion-W6)| Diego Alejandro Correa Díaz|
 
+## [Estrategia de pruebas](https://github.com/DSalamanca94/MISW-4203-DesarrolloMovil-Frontend/files/13405935/Estrategia.de.pruebas.pdf)
+
 # Sprint #3
 
 ## Historias a desarrollar
