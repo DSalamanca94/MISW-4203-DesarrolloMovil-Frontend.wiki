@@ -127,6 +127,7 @@ https://miro.com/app/board/uXjVNU_BAXg=/?share_link_id=15786966127
 ### Videos Reunion Retrospectiva
 - [Primera Retrospectiva](https://uniandes.sharepoint.com/:v:/s/MISO2023OCT-DEC/ESEu7wjocwpHkE6Vv8HnQvQBszMzNDQOtyKFxmIygno8_g?e=HvCwbA)
 - [Segunda Retrospectiva](https://uniandes.sharepoint.com/:v:/s/MISO2023OCT-DEC/EVkzoK-AEG9DoJVCsLvPHFcB60j63xrNClSobN1Y7OQm3A?e=NSJZH9&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZyIsInJlZmVycmFsQXBwUGxhdGZvcm0iOiJXZWIiLCJyZWZlcnJhbE1vZGUiOiJ2aWV3In19)
+- [Tercera Retrospectiva](https://uniandes.sharepoint.com/:v:/s/MISO2023OCT-DEC/EeX9l_5AJHFDvWOVX61fXfQBHsirpfVDTse8HM9G4Ivnmg?e=n9F8s5)
 
 
 # Sprint #2
