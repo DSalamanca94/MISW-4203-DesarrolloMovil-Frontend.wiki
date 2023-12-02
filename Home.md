@@ -171,5 +171,146 @@ https://miro.com/app/board/uXjVNU_BAXg=/?share_link_id=15786966127
 ### Diagrama de Componentes
 <img width="477" alt="ArqGeneral" src="https://github.com/DSalamanca94/MISW-4203-DesarrolloMovil-Frontend/assets/124537880/398bb3cf-1d3b-4683-a3a7-9feb8b7f13fe">
 
+# Uso de corutinas
+## Corutinas
 
+Esta aplicación utiliza coroutines de Kotlin para realizar operaciones asíncronas y tareas en segundo plano de manera eficiente. A continuación, se proporciona una visión general del uso de coroutines y algunas microoptimizaciones aplicadas:
+
+```kotlin
+// Ejemplo de lanzamiento de una coroutine
+viewModelScope.launch {
+    // Operación asíncrona
+    val result = RetroficClient.webService.getData()
+    // Guardar data para actualizar UI
+    val data = result.body()
+}
+```
+
+## Manejo de Errores
+
+```kotlin
+// Ejemplo de manejo de errores en una coroutine
+viewModelScope.launch {
+    try {
+        // Operación asíncrona
+        val result = RetroficClient.webService.getData()
+        // Validar respuesta exitosa
+        if (result.isSuccessful) {
+            // Guardar data para actualizar UI
+            val data = result.body()
+        } else {
+            // Manejar excepciones
+            handleError(result)    
+        }
+    } catch (e: Exception) {
+        // Manejar excepciones
+        handleError(e)
+    }
+}
+```
+
+## Caché y Microoptimizaciones
+
+Hemos aplicado microoptimizaciones en la gestión de coroutines para mejorar el rendimiento. Ejemplo:
+
+```kotlin
+private val getDataCache: MutableMap<Unit, Result<List<Musicians>>> = HashMap();
+val _result;
+
+viewModelScope.launch {
+    val cacheKey = Unit // Utilizamos Unit como clave ya que no hay argumentos para esta solicitud
+
+    if (getDataCache.containsKey(cacheKey)) {
+        val cacheResult = getDataCache[cacheKey]!!;
+        _result.postValue(cachedResult) 
+    } else {
+        try {
+            // Operación asíncrona
+            val result = RetroficClient.webService.getData()
+            // Validar respuesta exitosa
+            if (result.isSuccessful) {
+                // Guardar data para actualizar UI
+                _result = result.body();
+                getDataCahche..postValue(_result);
+            } else {
+                // Manejar excepciones
+                handleError(result)    
+            }
+        } catch (e: Exception) {
+            // Manejar excepciones
+            handleError(e)
+        }
+    }
+
+}
+```
+
+## Manejo de Hilos
+
+```kotlin
+// Especificación del hilo de fondo para la operación asíncrona
+viewModelScope.launch(Dispatchers.IO) {
+    // Operación asíncrona en un hilo de fondo
+    val result = RetroficClient.webService.getData();
+    // Actualizar la IU con el resultado
+    val response = withContext(Dispatchers.IO) {
+        RetroficClient.webService.getData();
+    }
+}
+```
+
+## Recomendaciones y mejores practicas
+
+- Utilizar **launch** para tareas asíncronas no bloqueantes.
+- Utilizar **Estrategias de caching** para evitar hacer peticiones innecesarias
+
+# Ejemplos de funciones utilizadas en la aplicación
+
+## addAlbumToMusician
+
+Esta función se utiliza para agregar un álbum a un músico. A continuación, se muestra cómo se manejan las coroutines para realizar la solicitud:
+
+```kotlin
+viewModelScope.launch {
+    // Realizar la solicitud para agregar un álbum a un músico
+    val response = RetroficClient.webService.addAlbumToMusician(musician, album)
+
+    withContext(Dispatchers.Main) {
+        println("Código de respuesta para agregar álbum: ${response.code()}");
+        println("Cuerpo de respuesta para agregar álbum: $response");
+
+        if(response.code() == 200) {
+            println("La operación se realizó con éxito: $response")
+        } else {
+            println("Error en la solicitud: ${response.code()}")
+            val errorBody = response.errorBody()?.string()
+            println("Detalles del error: $errorBody")
+        }
+    }
+}
+```
+
+## addAlbumToMusician
+
+Esta función se utiliza para agregar un álbum a un músico. A continuación, se muestra cómo se manejan las coroutines para realizar la solicitud:
+
+```kotlin
+viewModelScope.launch {
+    // Realizar la solicitud para agregar un álbum a un músico
+    val response = RetroficClient.webService.addAlbumToMusician(musician, album)
+
+    withContext(Dispatchers.Main) {
+        println("Código de respuesta para agregar álbum: ${response.code()}");
+        println("Cuerpo de respuesta para agregar álbum: $response");
+
+        if(response.code() == 200) {
+            println("La operación se realizó con éxito: $response")
+        } else {
+            println("Error en la solicitud: ${response.code()}")
+            val errorBody = response.errorBody()?.string()
+            println("Detalles del error: $errorBody")
+        }
+    }
+}
+```
 
