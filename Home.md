@@ -171,8 +171,9 @@ https://miro.com/app/board/uXjVNU_BAXg=/?share_link_id=15786966127
 ### Diagrama de Componentes
 <img width="477" alt="ArqGeneral" src="https://github.com/DSalamanca94/MISW-4203-DesarrolloMovil-Frontend/assets/124537880/398bb3cf-1d3b-4683-a3a7-9feb8b7f13fe">
 
+
 ### Diagrama de Paquetes
-<img width="459" alt="Captura de pantalla 2023-12-02 174540" src="https://github.com/DSalamanca94/MISW-4203-DesarrolloMovil-Frontend/assets/124537880/66ba9134-3d25-4a7b-8094-cd6f157e74bb">
+<img width="334" alt="Captura de pantalla 2023-12-02 180809" src="https://github.com/DSalamanca94/MISW-4203-DesarrolloMovil-Frontend/assets/124537880/9c326a61-b270-42a2-b98d-86285d322354">
 
 
 # Uso de corutinas
