@@ -290,25 +290,40 @@ viewModelScope.launch {
 }
 ```
 
-## addAlbumToMusician
+## getMusicians
 
-Esta función se utiliza para agregar un álbum a un músico. A continuación, se muestra cómo se manejan las coroutines para realizar la solicitud:
+Esta función se utiliza para obtener la lista de músicos. A continuación, se muestra cómo se manejan las coroutines y cómo se implementa un hashmap para caché:
 
 ```kotlin
 viewModelScope.launch {
-    // Realizar la solicitud para agregar un álbum a un músico
-    val response = RetroficClient.webService.addAlbumToMusician(musician, album)
+    // Clave de caché única para esta solicitud
+    val cacheKey = Unit;
 
-    withContext(Dispatchers.Main) {
-        println("Código de respuesta para agregar álbum: ${response.code()}");
-        println("Cuerpo de respuesta para agregar álbum: $response");
+    // Verificar si la respuesta está en caché
+    if (getMusiciansCache.containsKey(cacheKey)) {
+        val cacheResult = getMusiciansCache[cacheKey]!!;
+        _listaMusicians.postValue(cacheResult);
+    } else {
+        try {
+            // Si la respuesta no está en caché, realizar la solicitud a la API
+            val response = withContext(Dispatchers.IO) {
+                RetroficClient.webService.getMusicians();
+            }
 
-        if(response.code() == 200) {
-            println("La operación se realizó con éxito: $response")
-        } else {
-            println("Error en la solicitud: ${response.code()}")
-            val errorBody = response.errorBody()?.string()
-            println("Detalles del error: $errorBody")
+            if (response.isSuccessful) {
+                val musiciansList = response.body() ?: emptyList();
+                val result = Result.Success(musiciansList);
+                _listaMusicians.postValue(result);
+
+                // Almacenar el resultado en caché
+                getMusiciansCache[cacheKey] = result;
+            }
+        } catch (e: Exception) {
+            val errorResult = Result.Error(e);
+            _listaMusicians.postValue(errorResult);
+
+            // Almacenar el resultado de error en caché
+            getMusiciansCache[cacheKey] = errorResult;
         }
     }
 }
