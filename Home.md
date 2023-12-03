@@ -335,10 +335,10 @@ viewModelScope.launch {
 
 # Reflexión de los Sprint
 
-En un comienzo del proyecto se habia planteado una distribución de los Sprint que nos permitiera estudiar el nuevo lenguaje de programación en el primer sprint y se pudiera desarrollar con mas agilidad los trabajos de los próximos Sprint. En el diagrama de burnt se demuestra que se cumplieron con los propósitos de la aplicación.
+En un comienzo del proyecto se habia planteado una distribución de los Sprint que nos permitiera estudiar el nuevo lenguaje de programación en el primer sprint y se pudiera desarrollar con mas agilidad los trabajos de los próximos Sprint. En el diagrama de burnout se demuestra que se cumplieron con los propósitos de la aplicación.
 
 ![image](https://github.com/DSalamanca94/MISW-4203-DesarrolloMovil-Frontend/assets/124327900/6026273e-5d96-4ec6-a3eb-9877b1be43a3)
 
-
+Se lograron cumplir con los requisitos de la aplicación respecto a la funcionalidad cumpliendo con las HU. Se lograron completar todos los PUH de las historias desarrolladas. Sin embargo en la planeación de los Sprint no se tuvieron en cuenta que a lo a largo de cada sprint habrían tareas adicionales que implicaban cambiar código ya desarrollado y de la manera que se tenia que implementar el código. Algunas actividades tuvieron mayor grado de complejidad y al no ser tenidas en cuenta se empleo mas tiempo de implementación en cada uno de los Sprint.
 
 
