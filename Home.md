@@ -146,8 +146,6 @@ https://miro.com/app/board/uXjVNU_BAXg=/?share_link_id=15786966127
 |   W5         |[Ver](https://github.com/DSalamanca94/MISW-4203-DesarrolloMovil-Frontend/wiki/Reunion-W5)| Diego Alejandro Correa Díaz|
 |   W6         |[Ver](https://github.com/DSalamanca94/MISW-4203-DesarrolloMovil-Frontend/wiki/Reunion-W6)| Diego Alejandro Correa Díaz|
 
-## [Ver Documento Estrategia de pruebas](https://github.com/DSalamanca94/MISW-4203-DesarrolloMovil-Frontend/files/13405935/Estrategia.de.pruebas.pdf)
-
 # Sprint #3
 
 ## Historias a desarrollar
@@ -174,6 +172,8 @@ https://miro.com/app/board/uXjVNU_BAXg=/?share_link_id=15786966127
 ### Diagrama de Paquetes
 <img width="600" alt="Captura de pantalla 2023-12-02 174540" src="https://github.com/DSalamanca94/MISW-4203-DesarrolloMovil-Frontend/assets/124537880/7d5fb189-986b-4683-839f-ad3ee04c107f">
 
+# Estrategia de Pruebas
+[Estrategia de Pruebas.pdf](https://github.com/DSalamanca94/MISW-4203-DesarrolloMovil-Frontend/files/13538087/Estrategia.de.Pruebas.pdf)
 
 # Uso de corutinas
 ## Corutinas
