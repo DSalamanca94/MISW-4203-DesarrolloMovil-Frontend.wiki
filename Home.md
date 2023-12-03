@@ -161,8 +161,8 @@ https://miro.com/app/board/uXjVNU_BAXg=/?share_link_id=15786966127
 
 |Semana        | Bitácora  |  Elaborada por |
 |--------------|-----------|----------------|
-|   W7         |           |                |
-|   W8         |           |                |
+|   W7         |[Ver](https://github.com/DSalamanca94/MISW-4203-DesarrolloMovil-Frontend/wiki/Reunion-W7)|Diego Alejandro Correa Díaz|
+|   W8         |[Ver](https://github.com/DSalamanca94/MISW-4203-DesarrolloMovil-Frontend/wiki/Reunion-W8)|Diego Alejandro Correa Díaz|
 
 # Arquirtectura
 ### Diagrama de Clases
